@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.output/
+build/
+.cache/
+.turbo/
+.wrangler/
+.tanstack/
+.DS_Store
+*.tsbuildinfo
+package-lock.json
+bun.lock
